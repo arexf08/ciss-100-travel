@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - Travel Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Travel Website</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="visited.html">Places Visited</a>
+        <a href="popular.html">Popular Places</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="videos.html">Videos</a>
+        <a href="descriptions.html">Travel Details</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="tours.html">Group Tours</a>
+    </nav>
+    <hr>
+    <h2>Travel Reviews</h2>
+    <p>Share your travel experiences and let others know what you thought of your trip.</p>
+    <h3>Example Review</h3>
+    <p><strong>Destination:</strong> Paris, France</p>
+    <p><strong>Rating:</strong> 5/5</p>
+    <p>There were many interesting places to visit, and the Eiffel Tower was my favorite part of the trip.</p>
+    <hr>
+    <h3>Write a Review</h3>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+        <label for="destination">Destination:</label><br>
+        <input type="text" id="destination" name="destination"><br><br>
+        <label for="rating">Rating:</label><br>
+        <select id="rating" name="rating">
+            <option value="5">5 - Excellent</option>
+            <option value="4">4 - Good</option>
+            <option value="3">3 - Average</option>
+            <option value="2">2 - Poor</option>
+            <option value="1">1 - Terrible</option>
+        </select><br><br>
+        <label for="review">Review:</label><br>
+        <textarea id="review" name="review" rows="5" cols="40"></textarea><br><br>
+        <button type="button" disabled>Submit Review</button>
+        <input type="reset" value="Clear">
+    </form>
+    <p>Review submissions are not available yet.</p>
+    <hr>
+    <footer>
+        <p>Andrew and Tasir - CISS 100 Final Project</p>
+    </footer>
+</body>
+</html>
