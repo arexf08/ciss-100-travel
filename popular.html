@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,9 +6,116 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Popular Places - Travel Website</title>
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #eff7fc;
+            color: #222;
+        }
+
+        h1 {
+            background-color: #214f79;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        nav {
+            background-color: #337bb7;
+            text-align: center;
+            padding: 14px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        h2 {
+            color: #214f79;
+        }
+
+        .intro {
+            padding: 5px 20px;
+        }
+
+        .places {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .place {
+            background-color: white;
+            border: 1px solid #cbdde9;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .place img {
+            width: 100%;
+            height: 190px;
+            object-fit: cover;
+        }
+
+        .place h3 {
+            color: #214f79;
+            padding: 0 15px;
+        }
+
+        .place p {
+            padding: 0 15px;
+            line-height: 1.5;
+        }
+
+        .place .attraction {
+            color: #337bb7;
+            font-weight: bold;
+            padding-bottom: 12px;
+        }
+
+        .ending {
+            text-align: center;
+            padding: 20px;
+            color: #214f79;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #cbdde9;
+        }
+
+        footer {
+            background-color: #214f79;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 6px;
+            }
+        }
+    </style>
 </head>
+
 <body>
+
     <h1>Travel Website</h1>
+
     <nav>
         <a href="index.html">Home</a>
         <a href="visited.html">Places Visited</a>
@@ -18,7 +126,8 @@
         <a href="reviews.html">Reviews</a>
         <a href="tours.html">Group Tours</a>
     </nav>
-   <hr>
+
+    <hr>
 
     <div class="intro">
         <h2>Popular Places to Travel</h2>
